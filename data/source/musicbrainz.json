@@ -1,0 +1,4513 @@
+{
+ "source": "MusicBrainz web service (CC0 data), looked up 12 Dec 2026",
+ "checkedAt": "2026-12-12T10:20:00Z",
+ "results": {
+  "v001": {
+   "status": "skipped"
+  },
+  "v002": {
+   "status": "matched",
+   "mbid": "dc13e1c7-8428-3cbf-b9a1-e594736596ec",
+   "mbTitle": "Western Sky Ride",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "2008-02-12",
+   "originalYear": 2008,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.discogs.com/master/259800",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    }
+   ]
+  },
+  "v003": {
+   "status": "matched",
+   "mbid": "0d8562eb-7f72-427b-8a0b-984cc5ee7766",
+   "mbTitle": "An Awesome Wave",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "2012-05-28",
+   "originalYear": 2012,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0002338832",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/443194",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/%E2%88%86/an_awesome_wave/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1389280",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/2AxfZb5aQHIXgsB1HA6OLL",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/1695172",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://itunes.apple.com/gb/album/id1492899351",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/229904429",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v004": {
+   "status": "matched",
+   "mbid": "557e1cd5-5b6a-46c1-8d5b-45a32767449d",
+   "mbTitle": "Come to Daddy",
+   "mbType": "EP",
+   "mbSecondary": null,
+   "originalDate": "1997-10-16",
+   "originalYear": 1997,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000029269",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/27457",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/ep/aphex-twin/come-to-daddy/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1113910",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/0ofaIVDxemaYYQipgWRYKp",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/2796991",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://itunes.apple.com/nl/album/id282478739",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/16023146",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v005": {
+   "status": "matched",
+   "mbid": "9ae8f741-b1f6-41f3-9b13-5222db2df5b7",
+   "mbTitle": "July 4, 1900 – July 6 1971",
+   "mbType": "Album",
+   "mbSecondary": "Compilation",
+   "originalDate": "1971",
+   "originalYear": 1971,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.discogs.com/release/3225705",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v006": {
+   "status": "none"
+  },
+  "v007": {
+   "status": "matched",
+   "mbid": "870b5f8b-ef86-4dd9-b216-95ece06e7593",
+   "mbTitle": "Chess Masters",
+   "mbType": "Album",
+   "mbSecondary": "Compilation",
+   "originalDate": "1988",
+   "originalYear": 1988,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.discogs.com/master/714693",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    }
+   ]
+  },
+  "v008": {
+   "status": "matched",
+   "mbid": "0ff6c0af-9859-4b5f-b28a-ed9cf9271375",
+   "mbTitle": "Wilderness of Mirrors",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "2022-09-16",
+   "originalYear": 2022,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0003734580",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q119084565",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://blackangels.bandcamp.com/album/wilderness-of-mirrors",
+     "name": "Bandcamp",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.discogs.com/release/24529409",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v009": {
+   "status": "matched",
+   "mbid": "1732a522-65f7-316e-a40a-c76eba4ca5c7",
+   "mbTitle": "Psychedelic Underground",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1969-01",
+   "originalYear": 1969,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.discogs.com/release/1323116",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/bokaj-retsiem/psychedelic-underground-2/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v010": {
+   "status": "none"
+  },
+  "v011": {
+   "status": "none"
+  },
+  "v012": {
+   "status": "matched",
+   "mbid": "221c7244-c8ef-47ea-9456-50a944d77589",
+   "mbTitle": "Requiem",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1982",
+   "originalYear": 1982,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.discogs.com/master/360751",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    }
+   ]
+  },
+  "v013": {
+   "status": "matched",
+   "mbid": "99fc75a4-3ff2-4248-9ae2-65d7026c7296",
+   "mbTitle": "Ghosteen",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "2019-10-03",
+   "originalYear": 2019,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0003321217",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/1619220",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/nick-cave-and-the-bad-seeds/ghosteen/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q68308370",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/5TkXgoeyGznBNOjrw17eA7",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/348082687",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://itunes.apple.com/au/album/id1479214340",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://soundcloud.com/nickcaveofficial/sets/ghosteen",
+     "name": "SoundCloud",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/243583402",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v014": {
+   "status": "matched",
+   "mbid": "79389571-3648-4ab0-9055-7bd7e8dbaf96",
+   "mbTitle": "Idiot Prayer: Nick Cave Alone at Alexandra Palace",
+   "mbType": "Album",
+   "mbSecondary": "Live",
+   "originalDate": "2020-11-20",
+   "originalYear": 2020,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0003423734",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/1842405",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/nick-cave/idiot-prayer-nick-cave-alone-at-alexandra-palace/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q97798779",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/2q5FE0HvayCsZ0iz2CBjIp",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/353171227",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://itunes.apple.com/au/album/id1528158187",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/246255282",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v015": {
+   "status": "none"
+  },
+  "v016": {
+   "status": "none"
+  },
+  "v017": {
+   "status": "matched",
+   "mbid": "137d0c73-1cfb-4c9e-a5ac-a7eb9dc53cea",
+   "mbTitle": "No Geography",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "2019-04-12",
+   "originalYear": 2019,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0003249864",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/1522509",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/the-chemical-brothers/no-geography/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q63108250",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/7d1KwAPdMEBqCERVsKRUox",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/92820132",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://itunes.apple.com/album/id1450389806",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v018": {
+   "status": "matched",
+   "mbid": "34389b8b-1b1a-4e6c-8132-d48536dff7c0",
+   "mbTitle": "Brightlight",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "2024-10-25",
+   "originalYear": 2024,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0004368392",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/3657957",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/avishai-cohen/brightlight/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.deezer.com/album/586091782",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v019": {
+   "status": "matched",
+   "mbid": "d6075e4f-85f1-3d1a-be32-ec591cbad125",
+   "mbTitle": "Live Cream, Volume II",
+   "mbType": "Album",
+   "mbSecondary": "Live",
+   "originalDate": "1972",
+   "originalYear": 1972,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.discogs.com/master/35708",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1459027",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Live_Cream_Volume_II",
+     "name": "Wikipedia",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    }
+   ]
+  },
+  "v020": {
+   "status": "none"
+  },
+  "v021": {
+   "status": "matched",
+   "mbid": "7cd31244-186e-36bb-966f-fd6a90c0832c",
+   "mbTitle": "Seventeen Seconds",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1980-04-22",
+   "originalYear": 1980,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000194817",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/20278",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/the_cure/seventeen_seconds/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q853423",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.deezer.com/album/257633012",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://open.spotify.com/album/2KWHRfKSRpgsxNGIl2nQva",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/us/album/286646354",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/33351970",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v022": {
+   "status": "matched",
+   "mbid": "97650540-f489-40e1-957c-6fd67baa739d",
+   "mbTitle": "Songs of a Lost World",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "2024-11-01",
+   "originalYear": 2024,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0004382825",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/3642207",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/the-cure/songs-of-a-lost-world/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=D0zouW-xIuI",
+     "name": "YouTube",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q130356724",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://thecure.bandcamp.com/album/songs-of-a-lost-world",
+     "name": "Bandcamp",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/662383081",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/395993092",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/us/album/1782345790",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://open.spotify.com/album/53W8369kKMInRuuYppHY2D",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v023": {
+   "status": "matched",
+   "mbid": "cf5d6187-e43b-3848-ba51-8ec1df3d97e3",
+   "mbTitle": "The Head on the Door",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1985-08-13",
+   "originalYear": 1985,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000189687",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/22309",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/the_cure/the_head_on_the_door/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1931734",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/6HhpmJekzDCRu2K64ZbWqw",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/33262655",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/684665",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/gb/album/1443833316",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v024": {
+   "status": "matched",
+   "mbid": "76dc56cc-0f0f-31df-90cc-4522ca211a0d",
+   "mbTitle": "Three Imaginary Boys",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1979-05-08",
+   "originalYear": 1979,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000143449",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/20319",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/the_cure/three_imaginary_boys/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1415138",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/7qMuRtuE0f9Ct1wRInNT3q",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/us/album/282971238",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/35272811",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://thecure.bandcamp.com/album/three-imaginary-boys",
+     "name": "Bandcamp",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/1347676",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v025": {
+   "status": "matched",
+   "mbid": "8093fc8c-942c-30f3-a224-49dbc718f8e4",
+   "mbTitle": "Alive 1997",
+   "mbType": "Album",
+   "mbSecondary": "Live",
+   "originalDate": "1998",
+   "originalYear": 1998,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.discogs.com/master/26961",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1194636",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Alive_1997",
+     "name": "Wikipedia",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_n37440wtFP_bG6rEKmqA4EPs2KCz2IP5c",
+     "name": "YouTube Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://open.spotify.com/album/3Z7mPCcnwAzU7GtsRYf0HA",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://soundcloud.com/caplat/sets/alive-1997",
+     "name": "SoundCloud",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/299137",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/fr/album/742967894",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/2878851",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v026": {
+   "status": "matched",
+   "mbid": "48117b90-a16e-34ca-a514-19c702df1158",
+   "mbTitle": "Discovery",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "2001-02-26",
+   "originalYear": 2001,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000119560",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/26647",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/daft_punk/discovery/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1901313",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mz6eafmqdRHSaR4IwG0ll6J6rgv0_ZpGw",
+     "name": "YouTube Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://open.spotify.com/album/2noRn2Aes5aoNVsU6iWThc",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://soundcloud.com/daftpunkofficialmusic/sets/discovery-8",
+     "name": "SoundCloud",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/302127",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://itunes.apple.com/gb/album/id697194953",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/1550545",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v027": {
+   "status": "matched",
+   "mbid": "aa997ea0-2936-40bd-884d-3af8a0e064dc",
+   "mbTitle": "Random Access Memories",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "2013-05-17",
+   "originalYear": 2013,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0002521619",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/556257",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/daft_punk/random_access_memories/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q8119033",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://music.apple.com/fr/album/617154241",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kNhM2yaBTOVwrcZJepB1C9P3-n5_Sfy5c",
+     "name": "YouTube Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://open.spotify.com/album/4m2880jivSbbyEGAKfITCa",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/6575789",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.youtube.com/playlist?list=OLAK5uy_kNhM2yaBTOVwrcZJepB1C9P3-n5_Sfy5c",
+     "name": "YouTube",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://soundcloud.com/daftpunkofficialmusic/sets/random-access-memories-4",
+     "name": "SoundCloud",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/20115556",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v028": {
+   "status": "matched",
+   "mbid": "ba737e65-d396-3ca1-a5c2-41d10ff17ffa",
+   "mbTitle": "Love at the Greek",
+   "mbType": "Album",
+   "mbSecondary": "Live",
+   "originalDate": "1977",
+   "originalYear": 1977,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000189672",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/128525",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q17035679",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/0Ig7TIl3tp7SXKSQrLfTtw",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/7974618",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/us/album/1442216735",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/77641896",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v029": {
+   "status": "matched",
+   "mbid": "46a30189-f006-3c6e-b3e7-3bfff13aa7cb",
+   "mbTitle": "One Step Closer",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1980-09-22",
+   "originalYear": 1980,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.discogs.com/master/95294",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q7093243",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/6hAOTaaeJqRx50O0D1onzt",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/86416",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/us/album/1111351391",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v030": {
+   "status": "none"
+  },
+  "v031": {
+   "status": "matched",
+   "mbid": "a11f33bf-1573-3b99-bcc6-d0c6e6592bcd",
+   "mbTitle": "Saved",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1980-06-19",
+   "originalYear": 1980,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000690236",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/28153",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/bob_dylan/saved/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1753261",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/6ytk4mtIgQP7F67XL1nozV",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/6985432",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/us/album/717154574",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/22781392",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v032": {
+   "status": "none"
+  },
+  "v033": {
+   "status": "matched",
+   "mbid": "2afe820d-6783-3eef-8527-eefd61e3a134",
+   "mbTitle": "Secret Messages",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1983-06-17",
+   "originalYear": 1983,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000650114",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/21720",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/electric-light-orchestra/secret-messages/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1931642",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/78r6mzLPWq7Ke6Ld2vlypp",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/68527121",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/us/album/1413466895",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/92153954",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v034": {
+   "status": "matched",
+   "mbid": "31b90e00-3510-3bd8-809c-c4b19bbbb081",
+   "mbTitle": "Leave a Light",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1978",
+   "originalYear": 1978,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.discogs.com/master/337285",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    }
+   ]
+  },
+  "v035": {
+   "status": "none"
+  },
+  "v036": {
+   "status": "matched",
+   "mbid": "2425999b-b2bc-40f6-97e0-efe33897b701",
+   "mbTitle": "Apollonia",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "2018-03-16",
+   "originalYear": 2018,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.discogs.com/master/1334826",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q110605597",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://itunes.apple.com/us/album/id1296201863",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v037": {
+   "status": "none"
+  },
+  "v038": {
+   "status": "matched",
+   "mbid": "e2bef64d-cc0e-340e-b8de-85968992127c",
+   "mbTitle": "I Heard It Through the Grapevine",
+   "mbType": "Single",
+   "mbSecondary": null,
+   "originalDate": "1968",
+   "originalYear": 1968,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.discogs.com/release/1760513",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v039": {
+   "status": "matched",
+   "mbid": "cbea58eb-95c6-31ba-b804-756db4b0c7e3",
+   "mbTitle": "Defector",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1980",
+   "originalYear": 1980,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000205412",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/36311",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/steve-hackett/defector/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q2291735",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/2FeGoPAzYD733sjZNSNOQN",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/13203824",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/60713958",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v040": {
+   "status": "matched",
+   "mbid": "7ab9cb52-d9d1-3dd1-b678-45e0d6f98cc6",
+   "mbTitle": "The Cry of Love",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1971-03-05",
+   "originalYear": 1971,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000196787",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/25065",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/jimi-hendrix/the-cry-of-love/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q976150",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/7ykAHaoptbCYaO0HAjpgcL",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/8425606",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/us/album/910601361",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/33432739",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v041": {
+   "status": "matched",
+   "mbid": "a9bfd8ec-4fac-39db-a7bf-11639d48408e",
+   "mbTitle": "Primitive Cool",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1987-10-21",
+   "originalYear": 1987,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.discogs.com/master/97179",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1969388",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Primitive_Cool",
+     "name": "Wikipedia",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    }
+   ]
+  },
+  "v042": {
+   "status": "matched",
+   "mbid": "277825f9-e05c-3b57-bc4b-c49755ea5823",
+   "mbTitle": "Équinoxe",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1978-12",
+   "originalYear": 1978,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000190465",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/49172",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q856852",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.deezer.com/album/11101078",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://open.spotify.com/album/3qbcDYulqLnCaUkJ5edLVy",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v043": {
+   "status": "none"
+  },
+  "v044": {
+   "status": "matched",
+   "mbid": "3055cd07-9b9d-34ed-b227-942ba6977174",
+   "mbTitle": "Oxygène",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1976-12-05",
+   "originalYear": 1976,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000190343",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/43980",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/jean_michel_jarre/oxygene/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q15661",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/2fUrnjG4BPBH52aEAv1XyA",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/902083632",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/us/album/1719812323",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/491550815",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v045": {
+   "status": "matched",
+   "mbid": "ef311157-8b36-358e-a93e-72e0258b4f32",
+   "mbTitle": "The Worst of Jefferson Airplane",
+   "mbType": "Album",
+   "mbSecondary": "Compilation",
+   "originalDate": "1970-11",
+   "originalYear": 1970,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000652440",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/47879",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/comp/jefferson-airplane/the-worst-of-jefferson-airplane/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q898564",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://itunes.apple.com/us/album/id251180401",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v046": {
+   "status": "none"
+  },
+  "v047": {
+   "status": "matched",
+   "mbid": "20df37ba-ed63-3fd2-aea9-4a5c67f44d88",
+   "mbTitle": "Reg Strikes Back",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1988-06-01",
+   "originalYear": 1988,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000652292",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/95890",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/elton_john/reg_strikes_back/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q586254",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.deezer.com/album/124459",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://open.spotify.com/album/6X5nYddBsYWFHQvhN6SGDK",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://itunes.apple.com/us/album/id1440928005",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v048": {
+   "status": "none"
+  },
+  "v049": {
+   "status": "matched",
+   "mbid": "a52aeb84-0f3e-38b1-b5e0-35e868deb981",
+   "mbTitle": "Berlin Calling: The Soundtrack",
+   "mbType": "Album",
+   "mbSecondary": "Soundtrack",
+   "originalDate": "2008-10-02",
+   "originalYear": 2008,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.discogs.com/master/71275",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/paul-kalkbrenner/berlin-calling/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q574295",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.deezer.com/album/10133460",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/334819894",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://open.spotify.com/album/1PjYHybPrB6rU3qABrNldm",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/gb/album/1675655151",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v050": {
+   "status": "matched",
+   "mbid": "88d14ffc-2ca7-4ac9-a486-754243eb17db",
+   "mbTitle": "The Essence",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "2025-10-10",
+   "originalYear": 2025,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0004643069",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/3995473",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/paul-kalkbrenner/the-essence/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/0F4VMwBs6WyLR8YVyZysJp",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/831405481",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/de/album/1825411012",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/464475276",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v051": {
+   "status": "matched",
+   "mbid": "a50636b5-5233-3329-a7f3-dba3d0e00ef7",
+   "mbTitle": "In the Court of the Crimson King",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1969-10-10",
+   "originalYear": 1969,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000252242",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/406634",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/king-crimson/in-the-court-of-the-crimson-king/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q212799",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/5wec5BciMpDMzlEFpYeHse",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/78808872",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://itunes.apple.com/gb/album/id918534711",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/333602953",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v052": {
+   "status": "matched",
+   "mbid": "ef9dfb95-3217-3006-84e2-92037460eb27",
+   "mbTitle": "In the Wake of Poseidon",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1970-05-15",
+   "originalYear": 1970,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000650361",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/406645",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/king-crimson/in-the-wake-of-poseidon/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q521754",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/68W3ppXWhsOLOURmxzRkyA",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/89800242",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/gb/album/978458457",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/333602996",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v053": {
+   "status": "matched",
+   "mbid": "0ce021fc-c3bb-3a5c-8ff0-72fcf408d15a",
+   "mbTitle": "Live in Cook County Jail",
+   "mbType": "Album",
+   "mbSecondary": "Live",
+   "originalDate": "1971",
+   "originalYear": 1971,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000192704",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/223756",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q6657590",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://music.apple.com/us/album/1440859757",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v054": {
+   "status": "matched",
+   "mbid": "a4d2a86c-bbd6-352b-b9fa-f9da86df842c",
+   "mbTitle": "Live at the Regal",
+   "mbType": "Album",
+   "mbSecondary": "Live",
+   "originalDate": "1965",
+   "originalYear": 1965,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000650357",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/107099",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/b_b-king/live-at-the-regal/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q846100",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/7njGz7ZeDXL6cH3VnflcQ2",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/239674",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/1230358",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/us/album/1440831941",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v055": {
+   "status": "matched",
+   "mbid": "a4d2a86c-bbd6-352b-b9fa-f9da86df842c",
+   "mbTitle": "Live at the Regal",
+   "mbType": "Album",
+   "mbSecondary": "Live",
+   "originalDate": "1965",
+   "originalYear": 1965,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000650357",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/107099",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/b_b-king/live-at-the-regal/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q846100",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/7njGz7ZeDXL6cH3VnflcQ2",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/239674",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/1230358",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/us/album/1440831941",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v056": {
+   "status": "matched",
+   "mbid": "042fe94f-5846-469c-a739-38a9e0574d5c",
+   "mbTitle": "KIWANUKA",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "2019-10-25",
+   "originalYear": 2019,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0003311803",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/1628873",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/michael-kiwanuka/kiwanuka/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q78187297",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://music.apple.com/us/album/1474357932",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://open.spotify.com/album/1yIqauTni1V7l7djYAKSsZ",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/116581812",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/120971356",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v057": {
+   "status": "none"
+  },
+  "v058": {
+   "status": "none"
+  },
+  "v059": {
+   "status": "none"
+  },
+  "v060": {
+   "status": "matched",
+   "mbid": "7f6a4e72-9fee-39db-8817-63425f97a0f5",
+   "mbTitle": "Play",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1999-05-17",
+   "originalYear": 1999,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000243891",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/82202",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/moby/play/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1064897",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/7yqSkf4TGPOHUtDKMVjhbD",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/gb/album/1747763938",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/365157747",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v061": {
+   "status": "matched",
+   "mbid": "2cecdce1-a82c-3611-a032-4e01ddf2e4b2",
+   "mbTitle": "Monty Python’s Contractual Obligation Album",
+   "mbType": "Album",
+   "mbSecondary": "Spokenword",
+   "originalDate": "1980-10-06",
+   "originalYear": 1980,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000674297",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/58500",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q3862555",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.deezer.com/album/300790",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v062": {
+   "status": "matched",
+   "mbid": "29e6cb66-b7ce-35bc-84a0-180f1c941d5f",
+   "mbTitle": "Every Good Boy Deserves Favour",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1971",
+   "originalYear": 1971,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000190968",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/41295",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/the_moody_blues/every_good_boy_deserves_favour/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1382221",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    }
+   ]
+  },
+  "v063": {
+   "status": "matched",
+   "mbid": "817c4b72-755a-3627-8814-437fb65c043d",
+   "mbTitle": "To Our Children’s Children’s Children",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1969",
+   "originalYear": 1969,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000184009",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/41331",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/the-moody-blues/to-our-childrens-childrens-children/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q2035692",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/0DOOm1elam0KHqt0wH5ttu",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/437795607",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/gb/album/1675164040",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v064": {
+   "status": "none"
+  },
+  "v065": {
+   "status": "matched",
+   "mbid": "1d563513-87dc-308f-8bac-418fab4054cf",
+   "mbTitle": "Three Cheers for Sweet Revenge",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "2004-01-08",
+   "originalYear": 2004,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000738265",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/729401",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/my-chemical-romance/three-cheers-for-sweet-revenge/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q854644",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://music.apple.com/us/album/1156311431",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/68508918",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://open.spotify.com/album/3DuiGV3J09SUhvp8gqNx8h",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/91985",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v066": {
+   "status": "matched",
+   "mbid": "1b022e01-4da6-387b-8658-8678046e4cef",
+   "mbTitle": "Nevermind",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1991-09-24",
+   "originalYear": 1991,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000185616",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/13814",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/nirvana/nevermind/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q17444",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/4MRXGUCB89CliYc7YWICI0",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/1252978",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://itunes.apple.com/mx/album/id1440783122",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/203938225",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v067": {
+   "status": "matched",
+   "mbid": "1b022e01-4da6-387b-8658-8678046e4cef",
+   "mbTitle": "Nevermind",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1991-09-24",
+   "originalYear": 1991,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000185616",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/13814",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/nirvana/nevermind/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q17444",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/4MRXGUCB89CliYc7YWICI0",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/1252978",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://itunes.apple.com/mx/album/id1440783122",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/203938225",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v068": {
+   "status": "matched",
+   "mbid": "451dca98-c118-32e1-9244-c47ca9c3c0f9",
+   "mbTitle": "Definitely Maybe",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1994-08-30",
+   "originalYear": 1994,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000117851",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/52255",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/oasis/definitely_maybe/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q328993",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/4J0amttxitKO3C2qCab3YA",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/628464941",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/mx/album/1747005834",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/360915522",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ],
+   "coverVerifiedBy": "image loaded from coverartarchive.org on 2026-12-12"
+  },
+  "v069": {
+   "status": "matched",
+   "mbid": "2d1cf410-95f2-3562-a35d-4559bbacb452",
+   "mbTitle": "Hergest Ridge",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1974-08-28",
+   "originalYear": 1974,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000195163",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/14725",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/mike_oldfield/hergest_ridge/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q123543",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/1VvB8ygrV7cREvzpkqQWFG",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/620754",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/gb/album/1443130018",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/443262299",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v070": {
+   "status": "matched",
+   "mbid": "f5093c06-23e3-404f-aeaa-40f72885ee3a",
+   "mbTitle": "The Dark Side of the Moon",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1973-03-24",
+   "originalYear": 1973,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000191308",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/10362",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/pink-floyd/the-dark-side-of-the-moon/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q150901",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/3a0UOgDWw2pTajw85QPMiz",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://itunes.apple.com/gb/album/id464279671",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ],
+   "coverVerifiedBy": "image loaded from coverartarchive.org on 2026-12-12"
+  },
+  "v071": {
+   "status": "matched",
+   "mbid": "f2026101-945b-3d05-9ef4-aa718fc3feef",
+   "mbTitle": "The Wall",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1979-11-30",
+   "originalYear": 1979,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000195292",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/11329",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/pink-floyd/the-wall/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q151114",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://music.apple.com/gb/album/1065975633",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://open.spotify.com/album/5Dbax7G8SWrP9xyzkOvy2F",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/12114248",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/55391447",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_n-lE02j8pQkwGhsL5JLAPvbBAoAmxh9n8",
+     "name": "YouTube Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.youtube.com/playlist?list=OLAK5uy_n-lE02j8pQkwGhsL5JLAPvbBAoAmxh9n8",
+     "name": "YouTube",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v072": {
+   "status": "matched",
+   "mbid": "b7aa61ae-3572-32c0-8b93-6af78ea83760",
+   "mbTitle": "Ummagumma",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1969-10-25",
+   "originalYear": 1969,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000191310",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/20692",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/pink-floyd/ummagumma/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q206271",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://music.apple.com/gb/album/1065978159",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/1262260",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://open.spotify.com/album/4uuyGVEZpYaGB1HtewAogW",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lPp-jqBS8UtWe9J4F_uADQZzFXr8JoOGA",
+     "name": "YouTube Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.youtube.com/playlist?list=OLAK5uy_lPp-jqBS8UtWe9J4F_uADQZzFXr8JoOGA",
+     "name": "YouTube",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/55391725",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v073": {
+   "status": "matched",
+   "mbid": "1aa41b19-5a72-341b-bd91-4cf61d1dab6b",
+   "mbTitle": "Doolittle",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1989-04-17",
+   "originalYear": 1989,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000653196",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/16764",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/pixies/doolittle/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q909006",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/0DQyTVcDhK9wm0f6RaErWO",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/106387",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/us/album/7060469",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v074": {
+   "status": "none"
+  },
+  "v075": {
+   "status": "matched",
+   "mbid": "15dc9ccf-e33b-3f4d-8c81-8346388d0b29",
+   "mbTitle": "Lust for Life",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1977-08-29",
+   "originalYear": 1977,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000654897",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/38128",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/iggy_pop/lust_for_life/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q587585",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/2jnV6ytZOmt71iEC5xHEYz",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/42220171",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/74417481",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v076": {
+   "status": "matched",
+   "mbid": "bca9280e-28b4-327f-8fe0-fd918579e486",
+   "mbTitle": "Amnesiac",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "2001-05-30",
+   "originalYear": 2001,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000001712",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/2507",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/radiohead/amnesiac/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q223650",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/1HrMmB5useeZ0F5lHrMvl0",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/14879749",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://itunes.apple.com/mx/album/id1097864180",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://radiohead.bandcamp.com/album/amnesiac",
+     "name": "Bandcamp",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v077": {
+   "status": "matched",
+   "mbid": "5c14fd50-a2f1-3672-9537-b0dad91bea2f",
+   "mbTitle": "Hail to the Thief",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "2003-05-26",
+   "originalYear": 2003,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000028707",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/16962",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/radiohead/hail_to_the_thief/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q274963",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/5mzoI3VH0ZWk1pLFR6RoYy",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/14879739",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://itunes.apple.com/mx/album/id1097863576",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://radiohead.bandcamp.com/album/hail-to-the-thief",
+     "name": "Bandcamp",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v078": {
+   "status": "matched",
+   "mbid": "e404b349-7cef-398f-ac5e-ce06737341d1",
+   "mbTitle": "I Might Be Wrong: Live Recordings",
+   "mbType": "Album",
+   "mbSecondary": "Live",
+   "originalDate": "2001-11-07",
+   "originalYear": 2001,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000015418",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/97251",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/ep/radiohead/i_might_be_wrong__live_recordings/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1676232",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/1vdQ5t7iO2gC3OX7j2GFCt",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/14879753",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://itunes.apple.com/mx/album/id1097873905",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/58990547",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v079": {
+   "status": "matched",
+   "mbid": "6e335887-60ba-38f0-95af-fae7774336bf",
+   "mbTitle": "In Rainbows",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "2007-10-10",
+   "originalYear": 2007,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000496930",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/21520",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/radiohead/in_rainbows/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q223295",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/7eyQXxuf2nGj9d2367Gi5f",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://radiohead.bandcamp.com/album/in-rainbows",
+     "name": "Bandcamp",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v080": {
+   "status": "matched",
+   "mbid": "b8048f24-c026-3398-b23a-b5e50716cbc7",
+   "mbTitle": "The Bends",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1994-11-29",
+   "originalYear": 1994,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000628195",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/17008",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/radiohead/the_bends/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q221246",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/1P1LYaTMV1LnDiHA3LOows",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://soundcloud.com/zarathustra2k1/sets/radiohead-the-bends-1995",
+     "name": "SoundCloud",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/14880317",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/gb/album/1097862703",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://radiohead.bandcamp.com/album/the-bends",
+     "name": "Bandcamp",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/58990497",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v081": {
+   "status": "none"
+  },
+  "v082": {
+   "status": "matched",
+   "mbid": "6c8345df-f822-33af-b64a-eff2e46941b9",
+   "mbTitle": "Transformer",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1972-11-08",
+   "originalYear": 1972,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000191542",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/44278",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/lou_reed/transformer/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q631153",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://itunes.apple.com/us/album/id218761229",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://open.spotify.com/album/5SqbMEyAt8332ISGiLX0St",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/9883550",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/43719960",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v083": {
+   "status": "matched",
+   "mbid": "15085020-d16f-3d70-914b-131f2da99775",
+   "mbTitle": "Walk on the Wild Side: The Best of Lou Reed",
+   "mbType": "Album",
+   "mbSecondary": "Compilation",
+   "originalDate": "1977",
+   "originalYear": 1977,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.discogs.com/master/44407",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q748278",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    }
+   ]
+  },
+  "v084": {
+   "status": "matched",
+   "mbid": "3505588c-e132-4e67-86da-22642d82f9f2",
+   "mbTitle": "Waltzing Matilda (Love Has Gone Away)",
+   "mbType": "Album",
+   "mbSecondary": "Live",
+   "originalDate": "2016-06-17",
+   "originalYear": 2016,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0002954760",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/1459403",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/lou-reed/waltzing-matilda-love-has-gone-away.p/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    }
+   ]
+  },
+  "v085": {
+   "status": "none"
+  },
+  "v086": {
+   "status": "none"
+  },
+  "v087": {
+   "status": "none"
+  },
+  "v088": {
+   "status": "matched",
+   "mbid": "fdbc4f51-817d-33ab-af9f-4bcc22286932",
+   "mbTitle": "Tattoo You",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1981-08-18",
+   "originalYear": 1981,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000191643",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/38549",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/the_rolling_stones/tattoo_you/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q547315",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/3RWlnnrGMHsNWrgRXPUESk",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/265773252",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/201304399",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/gb/album/1580951493",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v089": {
+   "status": "none"
+  },
+  "v090": {
+   "status": "matched",
+   "mbid": "515d36a9-a39a-35d8-a522-7f5670fe558e",
+   "mbTitle": "Undercover",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1983-11-07",
+   "originalYear": 1983,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000195500",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/54355",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/the_rolling_stones/undercover/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1139077",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://music.apple.com/gb/album/1440813901",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v091": {
+   "status": "matched",
+   "mbid": "5dc38932-b507-3bcd-94a9-3b39c1d96526",
+   "mbTitle": "Caravanserai",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1972-10-11",
+   "originalYear": 1972,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000650738",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/37589",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/santana/caravanserai/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1035461",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    }
+   ],
+   "coverVerifiedBy": "image loaded from coverartarchive.org on 2026-12-12"
+  },
+  "v092": {
+   "status": "matched",
+   "mbid": "75b6c181-146e-3dec-b18e-9a7230b96ee7",
+   "mbTitle": "Moonflower",
+   "mbType": "Album",
+   "mbSecondary": "Live",
+   "originalDate": "1977-10",
+   "originalYear": 1977,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000191747",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/37598",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/santana/moonflower/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q671022",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/6qaPxi8XNIgu3ZzUvaG2sg",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/7740832",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/gb/album/871147087",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v093": {
+   "status": "matched",
+   "mbid": "8aa16958-d6c5-4d6b-9657-db437dd3a39b",
+   "mbTitle": "The Jazz Crooner",
+   "mbType": "Album",
+   "mbSecondary": "Compilation",
+   "originalDate": "2018",
+   "originalYear": 2018,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.discogs.com/release/12310340",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ],
+   "coverVerifiedBy": "image loaded from coverartarchive.org on 2026-12-12"
+  },
+  "v094": {
+   "status": "matched",
+   "mbid": "d8dde278-482c-3cc8-a530-fea70476f3a5",
+   "mbTitle": "The Queen Is Dead",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1986-06-16",
+   "originalYear": 1986,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000194895",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/20137",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/the_smiths/the_queen_is_dead/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q853308",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://tidal.com/album/68737340",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/1261474",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://open.spotify.com/album/5Y0p2XCgRRIjna91aQE8q7",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://itunes.apple.com/us/album/id464674642",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v095": {
+   "status": "matched",
+   "mbid": "8d838499-8121-313e-8c1d-72288b3dbcd7",
+   "mbTitle": "The Blues of Otis Spann",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1964",
+   "originalYear": 1964,
+   "coverFront": false,
+   "links": [
+    {
+     "url": "https://www.discogs.com/release/4365782",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v096": {
+   "status": "matched",
+   "mbid": "a228e24c-a789-42cc-9905-ad7ba2ff3e3e",
+   "mbTitle": "The Hall of Counterfeits",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "2021-06-04",
+   "originalYear": 2021,
+   "coverFront": false,
+   "links": [
+    {
+     "url": "https://www.discogs.com/release/19206169",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v097": {
+   "status": "matched",
+   "mbid": "7155e424-2bf4-30de-b997-fe2a352a494b",
+   "mbTitle": "Crisis? What Crisis?",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1975-11-10",
+   "originalYear": 1975,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000195960",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/25400",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/supertramp/crisis-what-crisis/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1140163",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/2Nip1nntVPSdHJs0ZcRRHg",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/gb/album/1867856071",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/490067184",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v098": {
+   "status": "matched",
+   "mbid": "16dfb4c9-0ec2-3e36-bd6c-bf898a09db5f",
+   "mbTitle": "Hyperborea",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1983-09",
+   "originalYear": 1983,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000192037",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/20398",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q2081520",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/4Mft3FkYzPHdWTmRW0yS1U",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.youtube.com/playlist?list=OLAK5uy_naF0vvR4c27KLh7QChUmEx2otRGkES7po",
+     "name": "YouTube",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v099": {
+   "status": "matched",
+   "mbid": "096f3aca-8515-3153-955f-95a7456f4962",
+   "mbTitle": "The Pick of Destiny",
+   "mbType": "Album",
+   "mbSecondary": "Soundtrack",
+   "originalDate": "2006-11-02",
+   "originalYear": 2006,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000563033",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/52517",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/tenacious-d/the-pick-of-destiny/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q2006933",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/4vxL3cLukzWtF16JD2eb2W",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/1442911",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/gb/album/1005716201",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/12197827",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v100": {
+   "status": "matched",
+   "mbid": "48d934ab-c736-30be-9564-6c4d945ba8ff",
+   "mbTitle": "Now",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1977-05-03",
+   "originalYear": 1977,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.discogs.com/master/105048",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Now_(The_Tubes_album)",
+     "name": "Wikipedia",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    }
+   ]
+  },
+  "v101": {
+   "status": "matched",
+   "mbid": "eb02333a-88dc-3f5e-851b-99c0dd7c97bc",
+   "mbTitle": "Wonderworld",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1974-06",
+   "originalYear": 1974,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000204175",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/31414",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/uriah-heep/wonderworld-3/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q1954874",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    }
+   ]
+  },
+  "v102": {
+   "status": "none"
+  },
+  "v103": {
+   "status": "matched",
+   "mbid": "b4d07cd4-9eba-36e3-95ab-4076e7e92d81",
+   "mbTitle": "Voyager 1",
+   "mbType": "Album",
+   "mbSecondary": "Live",
+   "originalDate": "1993-03-01",
+   "originalYear": 1993,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.discogs.com/master/782244",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/verve/voyager-1/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q217634",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/3sWHeUy4exrA0154Occ93Y",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/740897401",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v104": {
+   "status": "none"
+  },
+  "v105": {
+   "status": "none"
+  },
+  "v106": {
+   "status": "none"
+  },
+  "v107": {
+   "status": "matched",
+   "mbid": "617f7276-c553-480c-b87b-afbe7d4738f7",
+   "mbTitle": "תחת",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "2013-12-31",
+   "originalYear": 2013,
+   "coverFront": false,
+   "links": []
+  },
+  "v108": {
+   "status": "matched",
+   "mbid": "d5d7ff31-a01e-371c-bb13-cad2cd76b3c6",
+   "mbTitle": "ניו יורק - רפיח",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "2001",
+   "originalYear": 2001,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.discogs.com/master/3646998",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/%D7%A9%D7%99%D7%99%D7%92%D7%A2%D7%A6/%D7%A0%D7%99%D7%95-%D7%99%D7%95%D7%A8%D7%A7-%D7%A8%D7%A4%D7%99%D7%97/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q6583626",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/2AlmFmvIzmODHQ5uuoNu2v",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/123306642",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/us/album/1491763241",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/125760947",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  },
+  "v109": {
+   "status": "none"
+  },
+  "v110": {
+   "status": "matched",
+   "mbid": "11267884-baaa-38e5-a11c-0a4907ec1b98",
+   "mbTitle": "90125",
+   "mbType": "Album",
+   "mbSecondary": null,
+   "originalDate": "1983-11-07",
+   "originalYear": 1983,
+   "coverFront": true,
+   "links": [
+    {
+     "url": "https://www.allmusic.com/album/mw0000196430",
+     "name": "AllMusic",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.discogs.com/master/35745",
+     "name": "Discogs",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://rateyourmusic.com/release/album/yes/90125/",
+     "name": "RYM",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q276033",
+     "name": "Wikidata",
+     "kind": "info",
+     "via": "musicbrainz",
+     "scope": "release-group"
+    },
+    {
+     "url": "https://open.spotify.com/album/6nNlTIiFd3J06W0rJiiwlz",
+     "name": "Spotify",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://www.deezer.com/album/340834",
+     "name": "Deezer",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://music.apple.com/gb/album/1082025269",
+     "name": "Apple Music",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    },
+    {
+     "url": "https://tidal.com/album/4140590",
+     "name": "TIDAL",
+     "kind": "listen",
+     "via": "musicbrainz",
+     "scope": "release"
+    }
+   ]
+  }
+ },
+ "notes": "Exact title+artist matches only. Covers verified via release cover-art flags; links from MusicBrainz url relationships."
+}
