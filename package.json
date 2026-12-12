@@ -1,0 +1,16 @@
+{
+  "name": "gils-record-room",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gil's Record Room — a personal vinyl collection website. A life measured in records.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "seed": "node scripts/build-seed.mjs",
+    "enrich": "node scripts/enrich-musicbrainz.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node tests/api.test.mjs"
+  },
+  "license": "UNLICENSED"
+}
